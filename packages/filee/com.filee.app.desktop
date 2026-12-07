@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Filee
+GenericName=File Converter
+Comment=Convert files offline by drag and drop
+Exec=/opt/filee/Filee --convert %F
+Icon=com.filee.app
+Terminal=false
+Categories=Utility;
