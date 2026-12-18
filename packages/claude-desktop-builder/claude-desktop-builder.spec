@@ -1,6 +1,6 @@
 Name:           claude-desktop-builder
 Version:        1.0.6
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Builds and updates Claude Desktop for Fedora from the official upstream build
 
 License:        MIT
@@ -84,6 +84,12 @@ fi
 %dir %{_sharedstatedir}/%{name}
 
 %changelog
+* Fri Dec 18 2026 C.N. <contact@kareylo.fr> - 1.0.6-2
+- Split InRelease into message + detached signature like apt before
+  verifying it, so the binary-mode signature checks out and
+  --print-latest and the daily update work again
+  (dewzor/claude-desktop-fedora PR #17, applied locally)
+
 * Wed Dec 16 2026 dewzor <16418668+dewzor@users.noreply.github.com> - 1.0.6-1
 - Read Release with its detached Release.gpg when Anthropic's apt
   repository has no InRelease, so the daily update works again (#13, #14)
