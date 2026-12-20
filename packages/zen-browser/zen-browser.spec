@@ -11,7 +11,7 @@
 %global __requires_exclude ^(libclearkey|libfreeblpriv3|libgkcodecs|liblgpllibs|libmozavcodec|libmozavutil|libmozgtk|libmozinference|libmozsandbox|libmozsqlite3|libmozwayland|libnspr4|libnss3|libnssutil3|libonnxruntime|libplc4|libplds4|libsmime3|libsoftokn3|libssl3|libxul)\\.so.*$
 
 Name:           zen-browser
-Version:        1.27b
+Version:        1.27.1b
 Release:        1%{?dist}
 Summary:        Firefox-based browser focused on privacy and a calm workflow
 
@@ -58,6 +58,9 @@ done
 %{_datadir}/icons/hicolor/*/apps/zen-browser.png
 
 %changelog
+* Sun Dec 20 2026 copr-personal bot <noreply@github.com> - 1.27.1b-1
+- Update to 1.27.1b
+
 * Sat Dec 19 2026 copr-personal bot <noreply@github.com> - 1.27b-1
 - Update to 1.27b
 
