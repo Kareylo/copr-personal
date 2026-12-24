@@ -13,7 +13,7 @@
 %global __requires_exclude ^(liblttng-ust\\.so\\.0|libmscordaccore\\.so)
 
 Name:           filee
-Version:        2.7.0
+Version:        2.8.0
 Release:        1%{?dist}
 Summary:        Offline drag-and-drop file converter
 
@@ -89,6 +89,9 @@ install -Dpm0644 filee.png \
 %{_datadir}/gnome-shell/extensions/filee-donut@filee.sh
 
 %changelog
+* Thu Dec 24 2026 copr-personal bot <noreply@github.com> - 2.8.0-1
+- Update to 2.8.0
+
 * Fri Dec 18 2026 copr-personal bot <noreply@github.com> - 2.7.0-1
 - Update to 2.7.0
 
